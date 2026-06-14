@@ -1,0 +1,1028 @@
+Mengirim Request ke Proxy (10.115.198.204:8080):
+GET /index.html HTTP/1.1
+Host: 10.115.198.204
+Connection: close
+
+
+=== RESPONSE DARI SERVER/PROXY ===Mengirim Request ke Proxy (10.115.198.204:8080):
+GET /index.html HTTP/1.1
+Host: 10.115.198.204
+Connection: close
+
+Mengirim Request ke Proxy (10.115.198.204:8080):
+GET /index.html HTTP/1.1
+Host: 10.115.198.204
+Connection: close
+
+
+ngirim Request ke Proxy (10.115.198.204:8080):
+GET /index.html HTTP/1.1
+Host: 10.115.198.204
+Connection: close
+
+
+
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Content-Length: 4526
+Connection: close
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Network Learning System - IFLAB</title>
+    <meta name="description" content="Learn networking concepts like OSI, TCP/IP, QoS, and Socket Programming interactively.">
+    <meta name="keywords" content="networking, OSI, TCP/IP, QoS, socket programming">
+    <meta name="author" content="IFLAB">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/iflab.png">
+
+    <!-- Loader Style -->
+    <style>
+        #loader {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: #1e3a8a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            flex-direction: column;
+            color: white;
+        }
+
+        .spinner {
+            border: 5px solid rgba(255,255,255,0.2);
+            border-top: 5px solid white;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin-bottom: 15px;
+        }
+
+        @keyframes spin {
+            100% { transform: rotate(360deg); }
+        }
+
+        .hero h2 {
+            animation: fadeInUp 1s ease;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== LOADER ===== -->
+<div id="loader">
+    <div class="spinner"></div>
+    <p>Loading Network System...</p>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <img src="assets/iflab.png" alt="IFLAB Logo" width="70">
+    <h1>Network Learning System</h1>
+    <p>Interactive OSI, TCP/IP & Socket Programming</p>
+</header>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="osi.html">OSI Model</a>
+    <a href="tcpip.html">TCP/IP</a>
+    <a href="qos.html">QoS</a>
+    <a href="implementation.html">Socket</a>
+
+    <button onclick="toggleDark()" style="margin-left:20px;padding:6px 12px;border-radius:8px;border:none;cursor:pointer;">
+        🌙
+    </button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <h2>Master Networking the Smart Way 🚀</h2>
+    <p style="max-width: 600px; margin: 0 auto 20px auto; opacity: 0.9;">
+        Understand OSI, TCP/IP, QoS, and Socket Programming 
+        through interactive learning and real implementation.
+    </p>
+
+    <a href="#features" class="btn">Start Learning</a>
+</section>
+
+<!-- ===== FEATURE GRID ===== -->
+<section class="grid" id="features">
+
+    <a href="osi.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">OSI Model</div>
+            <div style="font-size: 0.9rem;">7-layer architecture</div>
+        </div>
+    </a>
+
+    <a href="tcpip.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">TCP/IP</div>
+            <div style="font-size: 0.9rem;">Internet communication</div>
+        </div>
+    </a>
+
+    <a href="qos.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">QoS</div>
+            <div style="font-size: 0.9rem;">Network performance</div>
+        </div>
+    </a>
+
+    <a href="implementation.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">Socket</div>
+            <div style="font-size: 0.9rem;">Client–Server impl.</div>
+        </div>
+    </a>
+
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="card">
+    <h2>About This Project</h2>
+    <img src="assets/network.png" class="img-center">
+
+    <p>
+        This website demonstrates networking concepts using a simple web server 
+        built with socket programming.
+    </p>
+
+    <ul>
+        <li>HTTP Request Handling</li>
+        <li>Static File Serving</li>
+        <li>Routing System</li>
+        <li>Custom Error Pages (404, 500, 502, 504)</li>
+    </ul>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>&copy; 2026 IFLAB | Network Learning Project</p>
+</footer>
+
+<!-- ===== SCRIPT ===== -->
+<script>
+/* Loader */
+window.onload = function() {
+    document.getElementById("loader").style.display = "none";
+}
+
+/* Dark Mode */
+function toggleDark() {
+    document.body.classList.toggle("dark");
+}
+
+/* Basic Error Redirect (optional enhancement) */
+window.onerror = function() {
+    window.location.href = "status/500.html";
+}
+</script>
+
+</body>
+</html>
+
+[INFO] Eksekusi selesai. Log telah disimpan ke 'log_client.txt'.
+Mengirim Request ke Proxy (10.115.198.204:8080):
+GET /index.html HTTP/1.1
+Host: 10.115.198.204
+Connection: close
+
+
+=== RESPONSE DARI SERVER/PROXY ====== RESPONSE DARI SERVER/PROXY ===
+
+
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Content-Length: 4526
+Connection: close
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Network Learning System - IFLAB</title>
+    <meta name="description" content="Learn networking concepts like OSI, TCP/IP, QoS, and Socket Programming interactively.">
+    <meta name="keywords" content="networking, OSI, TCP/IP, QoS, socket programming">
+    <meta name="author" content="IFLAB">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/iflab.png">
+
+    <!-- Loader Style -->
+    <style>
+        #loader {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: #1e3a8a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            flex-direction: column;
+            color: white;
+        }
+
+        .spinner {
+            border: 5px solid rgba(255,255,255,0.2);
+            border-top: 5px solid white;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin-bottom: 15px;
+        }
+
+        @keyframes spin {
+            100% { transform: rotate(360deg); }
+        }
+
+        .hero h2 {
+            animation: fadeInUp 1s ease;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== LOADER ===== -->
+<div id="loader">
+    <div class="spinner"></div>
+    <p>Loading Network System...</p>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <img src="assets/iflab.png" alt="IFLAB Logo" width="70">
+    <h1>Network Learning System</h1>
+    <p>Interactive OSI, TCP/IP & Socket Programming</p>
+</header>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="osi.html">OSI Model</a>
+    <a href="tcpip.html">TCP/IP</a>
+    <a href="qos.html">QoS</a>
+    <a href="implementation.html">Socket</a>
+
+    <button onclick="toggleDark()" style="margin-left:20px;padding:6px 12px;border-radius:8px;border:none;cursor:pointer;">
+        🌙
+    </button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <h2>Master Networking the Smart Way 🚀</h2>
+    <p style="max-width: 600px; margin: 0 auto 20px auto; opacity: 0.9;">
+        Understand OSI, TCP/IP, QoS, and Socket Programming 
+        through interactive learning and real implementation.
+    </p>
+
+    <a href="#features" class="btn">Start Learning</a>
+</section>
+
+<!-- ===== FEATURE GRID ===== -->
+<section class="grid" id="features">
+
+    <a href="osi.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">OSI Model</div>
+            <div style="font-size: 0.9rem;">7-layer architecture</div>
+        </div>
+    </a>
+
+    <a href="tcpip.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">TCP/IP</div>
+            <div style="font-size: 0.9rem;">Internet communication</div>
+        </div>
+    </a>
+
+    <a href="qos.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">QoS</div>
+            <div style="font-size: 0.9rem;">Network performance</div>
+        </div>
+    </a>
+
+    <a href="implementation.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">Socket</div>
+            <div style="font-size: 0.9rem;">Client–Server impl.</div>
+        </div>
+    </a>
+
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="card">
+    <h2>About This Project</h2>
+    <img src="assets/network.png" class="img-center">
+
+    <p>
+        This website demonstrates networking concepts using a simple web server 
+        built with socket programming.
+    </p>
+
+    <ul>
+        <li>HTTP Request Handling</li>
+        <li>Static File Serving</li>
+        <li>Routing System</li>
+        <li>Custom Error Pages (404, 500, 502, 504)</li>
+    </ul>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>&copy; 2026 IFLAB | Network Learning Project</p>
+</footer>
+
+<!-- ===== SCRIPT ===== -->
+<script>
+/* Loader */
+window.onload = function() {
+    document.getElementById("loader").style.display = "none";
+}
+
+/* Dark Mode */
+function toggleDark() {
+    document.body.classList.toggle("dark");
+}
+
+/* Basic Error Redirect (optional enhancement) */
+window.onerror = function() {
+    window.location.href = "status/500.html";
+}
+</script>
+
+</body>
+</html>
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Content-Length: 4526
+Connection: close
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Network Learning System - IFLAB</title>
+    <meta name="description" content="Learn networking concepts like OSI, TCP/IP, QoS, and Socket Programming interactively.">
+    <meta name="keywords" content="networking, OSI, TCP/IP, QoS, socket programming">
+    <meta name="author" content="IFLAB">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/iflab.png">
+
+    <!-- Loader Style -->
+    <style>
+        #loader {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: #1e3a8a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            flex-direction: column;
+            color: white;
+        }
+
+        .spinner {
+            border: 5px solid rgba(255,255,255,0.2);
+            border-top: 5px solid white;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin-bottom: 15px;
+        }
+
+        @keyframes spin {
+            100% { transform: rotate(360deg); }
+        }
+
+        .hero h2 {
+            animation: fadeInUp 1s ease;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== LOADER ===== -->
+<div id="loader">
+    <div class="spinner"></div>
+    <p>Loading Network System...</p>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <img src="assets/iflab.png" alt="IFLAB Logo" width="70">
+    <h1>Network Learning System</h1>
+    <p>Interactive OSI, TCP/IP & Socket Programming</p>
+</header>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="osi.html">OSI Model</a>
+    <a href="tcpip.html">TCP/IP</a>
+    <a href="qos.html">QoS</a>
+    <a href="implementation.html">Socket</a>
+
+    <button onclick="toggleDark()" style="margin-left:20px;padding:6px 12px;border-radius:8px;border:none;cursor:pointer;">
+        🌙
+    </button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <h2>Master Networking the Smart Way 🚀</h2>
+    <p style="max-width: 600px; margin: 0 auto 20px auto; opacity: 0.9;">
+        Understand OSI, TCP/IP, QoS, and Socket Programming 
+        through interactive learning and real implementation.
+    </p>
+
+    <a href="#features" class="btn">Start Learning</a>
+</section>
+
+<!-- ===== FEATURE GRID ===== -->
+<section class="grid" id="features">
+
+    <a href="osi.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">OSI Model</div>
+            <div style="font-size: 0.9rem;">7-layer architecture</div>
+        </div>
+    </a>
+
+    <a href="tcpip.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">TCP/IP</div>
+            <div style="font-size: 0.9rem;">Internet communication</div>
+        </div>
+    </a>
+
+    <a href="qos.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">QoS</div>
+            <div style="font-size: 0.9rem;">Network performance</div>
+        </div>
+    </a>
+
+    <a href="implementation.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">Socket</div>
+            <div style="font-size: 0.9rem;">Client–Server impl.</div>
+        </div>
+    </a>
+
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="card">
+    <h2>About This Project</h2>
+    <img src="assets/network.png" class="img-center">
+
+    <p>
+        This website demonstrates networking concepts using a simple web server 
+        built with socket programming.
+    </p>
+
+    <ul>
+        <li>HTTP Request Handling</li>
+        <li>Static File Serving</li>
+        <li>Routing System</li>
+        <li>Custom Error Pages (404, 500, 502, 504)</li>
+    </ul>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>&copy; 2026 IFLAB | Network Learning Project</p>
+</footer>
+
+<!-- ===== SCRIPT ===== -->
+<script>
+/* Loader */
+window.onload = function() {
+    document.getElementById("loader").style.display = "none";
+}
+
+/* Dark Mode */
+function toggleDark() {
+    document.body.classList.toggle("dark");
+}
+
+/* Basic Error Redirect (optional enhancement) */
+window.onerror = function() {
+    window.location.href = "status/500.html";
+}
+</script>
+
+</body>
+</html>HT
+[INFO] Eksekusi selesai. Log telah disimpan ke 'log_client.txt'.ength: 4526
+Connection: close
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Network Learning System - IFLAB</title>
+    <meta name="description" content="Learn networking concepts like OSI, TCP/IP, QoS, and Socket Programming interactively.">
+    <meta name="keywords" content="networking, OSI, TCP/IP, QoS, socket programming">
+    <meta name="author" content="IFLAB">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/iflab.png">
+
+    <!-- Loader Style -->
+    <style>
+        #loader {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: #1e3a8a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            flex-direction: column;
+            color: white;
+        }
+
+        .spinner {
+            border: 5px solid rgba(255,255,255,0.2);
+            border-top: 5px solid white;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin-bottom: 15px;
+        }
+
+        @keyframes spin {
+            100% { transform: rotate(360deg); }
+        }
+
+        .hero h2 {
+            animation: fadeInUp 1s ease;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== LOADER ===== -->
+<div id="loader">
+    <div class="spinner"></div>
+    <p>Loading Network System...</p>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <img src="assets/iflab.png" alt="IFLAB Logo" width="70">
+    <h1>Network Learning System</h1>
+    <p>Interactive OSI, TCP/IP & Socket Programming</p>
+</header>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="osi.html">OSI Model</a>
+    <a href="tcpip.html">TCP/IP</a>
+    <a href="qos.html">QoS</a>
+    <a href="implementation.html">Socket</a>
+
+    <button onclick="toggleDark()" style="margin-left:20px;padding:6px 12px;border-radius:8px;border:none;cursor:pointer;">
+        🌙
+    </button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <h2>Master Networking the Smart Way 🚀</h2>
+    <p style="max-width: 600px; margin: 0 auto 20px auto; opacity: 0.9;">
+        Understand OSI, TCP/IP, QoS, and Socket Programming 
+        through interactive learning and real implementation.
+    </p>
+
+    <a href="#features" class="btn">Start Learning</a>
+</section>
+
+<!-- ===== FEATURE GRID ===== -->
+<section class="grid" id="features">
+
+    <a href="osi.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">OSI Model</div>
+            <div style="font-size: 0.9rem;">7-layer architecture</div>
+        </div>
+    </a>
+
+    <a href="tcpip.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">TCP/IP</div>
+            <div style="font-size: 0.9rem;">Internet communication</div>
+        </div>
+    </a>
+
+    <a href="qos.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">QoS</div>
+            <div style="font-size: 0.9rem;">Network performance</div>
+        </div>
+    </a>
+
+    <a href="implementation.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">Socket</div>
+            <div style="font-size: 0.9rem;">Client–Server impl.</div>
+        </div>
+    </a>
+
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="card">
+    <h2>About This Project</h2>
+    <img src="assets/network.png" class="img-center">
+
+    <p>
+        This website demonstrates networking concepts using a simple web server 
+        built with socket programming.
+    </p>
+
+    <ul>
+        <li>HTTP Request Handling</li>
+        <li>Static File Serving</li>
+        <li>Routing System</li>
+        <li>Custom Error Pages (404, 500, 502, 504)</li>
+    </ul>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>&copy; 2026 IFLAB | Network Learning Project</p>
+</footer>
+
+<!-- ===== SCRIPT ===== -->
+<script>
+/* Loader */
+window.onload = function() {
+    document.getElementById("loader").style.display = "none";
+}
+
+/* Dark Mode */
+function toggleDark() {
+    document.body.classList.toggle("dark");
+}
+
+/* Basic Error Redirect (optional enhancement) */
+window.onerror = function() {
+    window.location.href = "status/500.html";
+}
+</script>
+
+</body>
+</html>
+
+
+[INFO] Eksekusi selesai. Log telah disimpan ke 'log_client.txt'.
+[INFO] Eksekusi selesai. Log telah disimpan ke 'log_client.txt'.
+
+=== RESPONSE DARI SERVER/PROXY ===
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Content-Length: 4526
+Connection: close
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Network Learning System - IFLAB</title>
+    <meta name="description" content="Learn networking concepts like OSI, TCP/IP, QoS, and Socket Programming interactively.">
+    <meta name="keywords" content="networking, OSI, TCP/IP, QoS, socket programming">
+    <meta name="author" content="IFLAB">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/iflab.png">
+
+    <!-- Loader Style -->
+    <style>
+        #loader {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: #1e3a8a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            flex-direction: column;
+            color: white;
+        }
+
+        .spinner {
+            border: 5px solid rgba(255,255,255,0.2);
+            border-top: 5px solid white;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin-bottom: 15px;
+        }
+
+        @keyframes spin {
+            100% { transform: rotate(360deg); }
+        }
+
+        .hero h2 {
+            animation: fadeInUp 1s ease;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== LOADER ===== -->
+<div id="loader">
+    <div class="spinner"></div>
+    <p>Loading Network System...</p>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <img src="assets/iflab.png" alt="IFLAB Logo" width="70">
+    <h1>Network Learning System</h1>
+    <p>Interactive OSI, TCP/IP & Socket Programming</p>
+</header>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="osi.html">OSI Model</a>
+    <a href="tcpip.html">TCP/IP</a>
+    <a href="qos.html">QoS</a>
+    <a href="implementation.html">Socket</a>
+
+    <button onclick="toggleDark()" style="margin-left:20px;padding:6px 12px;border-radius:8px;border:none;cursor:pointer;">
+        🌙
+    </button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <h2>Master Networking the Smart Way 🚀</h2>
+    <p style="max-width: 600px; margin: 0 auto 20px auto; opacity: 0.9;">
+        Understand OSI, TCP/IP, QoS, and Socket Programming 
+        through interactive learning and real implementation.
+    </p>
+
+    <a href="#features" class="btn">Start Learning</a>
+</section>
+
+<!-- ===== FEATURE GRID ===== -->
+<section class="grid" id="features">
+
+    <a href="osi.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">OSI Model</div>
+            <div style="font-size: 0.9rem;">7-layer architecture</div>
+        </div>
+    </a>
+
+    <a href="tcpip.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">TCP/IP</div>
+            <div style="font-size: 0.9rem;">Internet communication</div>
+        </div>
+    </a>
+
+    <a href="qos.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">QoS</div>
+            <div style="font-size: 0.9rem;">Network performance</div>
+        </div>
+    </a>
+
+    <a href="implementation.html">
+        <div class="box">
+            <div style="font-size: 1.2rem;">Socket</div>
+            <div style="font-size: 0.9rem;">Client–Server impl.</div>
+        </div>
+    </a>
+
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="card">
+    <h2>About This Project</h2>
+    <img src="assets/network.png" class="img-center">
+
+    <p>
+        This website demonstrates networking concepts using a simple web server 
+        built with socket programming.
+    </p>
+
+    <ul>
+        <li>HTTP Request Handling</li>
+        <li>Static File Serving</li>
+        <li>Routing System</li>
+        <li>Custom Error Pages (404, 500, 502, 504)</li>
+    </ul>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>&copy; 2026 IFLAB | Network Learning Project</p>
+</footer>
+
+<!-- ===== SCRIPT ===== -->
+<script>
+/* Loader */
+window.onload = function() {
+    document.getElementById("loader").style.display = "none";
+}
+
+/* Dark Mode */
+function toggleDark() {
+    document.body.classList.toggle("dark");
+}
+
+/* Basic Error Redirect (optional enhancement) */
+window.onerror = function() {
+    window.location.href = "status/500.html";
+}
+</script>
+
+</body>
+</html>
+
+[INFO] Eksekusi selesai. Log telah disimpan ke 'log_client.txt'.
+Memulai pengujian UDP QoS ke 10.115.198.103:9000 (10 paket)...
+
+Reply dari 10.115.198.103: seq=1 time=82.49 ms
+Reply dari 10.115.198.103: seq=2 time=6.07 ms
+Reply dari 10.115.198.103: seq=3 time=13.55 ms
+Reply dari 10.115.198.103: seq=4 time=8.15 ms
+Reply dari 10.115.198.103: seq=5 time=9.40 ms
+Reply dari 10.115.198.103: seq=6 time=7.33 ms
+Reply dari 10.115.198.103: seq=7 time=12.55 ms
+Reply dari 10.115.198.103: seq=8 time=10.83 ms
+Reply dari 10.115.198.103: seq=9 time=9.46 ms
+Reply dari 10.115.198.103: seq=10 time=10.03 ms
+
+--- Statistik QoS UDP ---
+Packets: Sent = 10, Received = 10, Lost = 0 (0.0% loss)
+RTT (ms): Min = 6.07, Avg = 16.99, Max = 82.49
+Jitter: 11.28 ms
+Throughput: 11.60 kbps
+
+[INFO] Eksekusi selesai. Log telah disimpan ke 'log_client.txt'.
+Memulai pengujian UDP QoS ke 10.115.198.103:9000 (10 paket)...
+
+Reply dari 10.115.198.103: seq=1 time=17.13 ms
+Reply dari 10.115.198.103: seq=2 time=26.81 ms
+Reply dari 10.115.198.103: seq=3 time=11.14 ms
+Reply dari 10.115.198.103: seq=4 time=8.23 ms
+Reply dari 10.115.198.103: seq=5 time=12.57 ms
+Reply dari 10.115.198.103: seq=6 time=18.49 ms
+Reply dari 10.115.198.103: seq=7 time=18.41 ms
+Reply dari 10.115.198.103: seq=8 time=21.01 ms
+Reply dari 10.115.198.103: seq=9 time=21.86 ms
+Reply dari 10.115.198.103: seq=10 time=23.15 ms
+
+--- Statistik QoS UDP ---
+Packets: Sent = 10, Received = 10, Lost = 0 (0.0% loss)
+RTT (ms): Min = 8.23, Avg = 17.88, Max = 26.81
+Jitter: 4.81 ms
+Throughput: 10.89 kbps
+
+[INFO] Eksekusi selesai. Log telah disimpan ke 'log_client.txt'.
+Memulai pengujian UDP QoS ke 10.115.198.103:9000 (10 paket)...
+Memulai pengujian UDP QoS ke 10.115.198.103:9000 (10 paket)...
+
+
+Memulai pengujian UDP QoS ke 10.115.198.103:9000 (10 paket)...
+
+Memulai pengujian UDP QoS ke 10.115.198.103:9000 (10 paket)...
+
+Reply dari 10.115.198.103: seq=1 time=11.00 msReply dari 10.115.198.103: seq=1 time=10.75 ms
+
+
+Memulai pengujian UDP QoS ke 10.115.198.103:9000 (10 paket)...
+
+Reply dari 10.115.198.103: seq=2 time=9.46 msReply dari 10.115.198.103: seq=1 time=9.29 ms
+
+
+
+
+Reply dari 10.115.198.103: seq=3 time=10.45 ms
+
+Reply dari 10.115.198.103: seq=2 time=19.24 ms
+
+
+
+
+Reply dari 10.115.198.103: seq=5 time=8.49 ms
+
+
+
+Reply dari 10.115.198.103: seq=3 time=10.78 ms
+Reply dari 10.115.198.103: seq=4 time=9.29 mss
+
+
+
+
+Reply dari 10.115.198.103: seq=6 time=8.63 ms
+
+
+Reply dari 10.115.198.103: seq=7 time=10.89 ms
+
+Reply dari 10.115.198.103: seq=8 time=10.96 ms
+
+
+
+Reply dari 10.115.198.103: seq=8 time=11.85 ms
+
+
+
+
+Reply dari 10.115.198.103: seq=9 time=11.95 mssReply dari 10.115.198.103: seq=9 time=12.23 ms
+
+
+
+
+--- Statistik QoS UDP ---
+--- Statistik QoS UDP ---
+Packets: Sent = 10, Received = 10, Lost = 0 (0.0% loss)Packets: Sent = 10, Received = 10, Lost = 0 (0.0% loss)
+RTT (ms): Min = 8.49, Avg = 10.53, Max = 11.94
+
+T (ms): Min = 8.32, Avg = 10.49, Max = 12.03Jitter: 1.07 ms
+
+tter: 1.12 msThroughput: 18.04 kbps
+Throughput: 18.10 kbps
+
+
+[INFO] Eksekusi selesai. Log telah disimpan ke 'log_client.txt'.
+
+[INFO] Eksekusi selesai. Log telah disimpan ke 'log_client.txt'.
+Reply dari 10.115.198.103: seq=8 time=16.23 ms
+Reply dari 10.115.198.103: seq=10 time=13.30 ms
+
+--- Statistik QoS UDP ---
+Packets: Sent = 10, Received = 10, Lost = 0 (0.0% loss)
+RTT (ms): Min = 8.44, Avg = 11.91, Max = 19.63
+Jitter: 4.00 ms
+Throughput: 15.79 kbps
+
+[INFO] Eksekusi selesai. Log telah disimpan ke 'log_client.txt'.
+Reply dari 10.115.198.103: seq=9 time=15.27 mss
+
+
+--- Statistik QoS UDP ---
+Packets: Sent = 10, Received = 10, Lost = 0 (0.0% loss)
+RTT (ms): Min = 7.78, Avg = 12.18, Max = 19.32
+Jitter: 4.79 ms
+Throughput: 15.63 kbps
+
+[INFO] Eksekusi selesai. Log telah disimpan ke 'log_client.txt'.
+Reply dari 10.115.198.103: seq=10 time=11.56 ms
+
+--- Statistik QoS UDP ---
+Packets: Sent = 10, Received = 10, Lost = 0 (0.0% loss)
+RTT (ms): Min = 8.34, Avg = 12.50, Max = 19.24
+Jitter: 4.04 ms
+Throughput: 15.36 kbps
+
+[INFO] Eksekusi selesai. Log telah disimpan ke 'log_client.txt'.

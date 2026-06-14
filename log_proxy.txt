@@ -1,0 +1,50 @@
+
+=== PROXY DINYALAKAN PADA 2026-05-22 17:27:15 ===
+Proxy Server listening on port 8080...
+Forwarding to Web Server at 10.115.198.103:8000
+[MISS] 10.115.198.44 - /index.html - 69.45ms
+[MISS] 10.115.198.44 - /css/style.css - 214.39ms
+[MISS] 10.115.198.44 - /assets/iflab.png - 81.40ms
+[MISS] 10.115.198.44 - /assets/network.png - 1152.46ms
+[HIT] 10.115.198.44 - /index.html - 3.78ms
+[HIT] 10.115.198.44 - /css/style.css - 73.14ms
+[HIT] 10.115.198.44 - /assets/iflab.png - 10.62ms
+[HIT] 10.115.198.44 - /assets/network.png - 12.67ms
+[MISS] 10.115.198.44 - /kamngfakng - 44.29ms
+[HIT] 10.115.198.44 - /css/style.css - 111.36ms
+[HIT] 10.115.198.44 - /index.html - 0.73ms
+[HIT] 10.115.198.44 - /css/style.css - 36.86ms
+[HIT] 10.115.198.44 - /assets/iflab.png - 0.93ms
+[HIT] 10.115.198.44 - /assets/network.png - 3.92ms
+[MISS] 10.115.198.44 - /agagagag - 330.44ms
+[HIT] 10.115.198.44 - /css/style.css - 540.01ms
+[HIT] 10.115.198.44 - /index.html - 0.94ms
+[HIT] 10.115.198.44 - /css/style.css - 51.45ms
+[HIT] 10.115.198.44 - /assets/iflab.png - 1.37ms
+[HIT] 10.115.198.44 - /assets/network.png - 3.39ms
+[MISS] 10.115.198.44 - /500 - 49.53ms
+[HIT] 10.115.198.44 - /css/style.css - 100.44ms
+[ERROR 502] 10.115.198.44 - /502 - 37.11ms
+[HIT] 10.115.198.44 - /css/style.css - 77.69ms
+[ERROR 504] 10.115.198.44 - /index.html - 2004.38ms
+[ERROR 504] 10.115.198.44 - /css/style.css - 4050.40ms
+[MISS] 10.115.198.44 - /index.html - 33.20ms
+[HIT] 10.115.198.44 - /index.html - 1.30ms[HIT] 10.115.198.44 - /index.html - 1.78ms[HIT] 10.115.198.44 - /index.html - 1.52ms
+
+
+[HIT] 10.115.198.44 - /index.html - 0.24ms
+[HIT] 10.115.198.44 - /index.html - 0.77ms
+[MISS] 10.115.198.44 - /css/style.css - 126.34ms
+[MISS] 10.115.198.44 - /assets/iflab.png - 59.61ms
+[MISS] 10.115.198.44 - /assets/network.png - 715.79ms
+[HIT] 10.115.198.44 - /assets/iflab.png - 18.54ms
+[HIT] 10.115.198.44 - /index.html - 0.69ms
+[HIT] 10.115.198.44 - /css/style.css - 35.93ms
+[HIT] 10.115.198.44 - /assets/iflab.png - 1.01ms
+[HIT] 10.115.198.44 - /assets/network.png - 9.64ms
+[HIT] 10.115.198.44 - /assets/iflab.png - 0.59ms
+[HIT] 10.115.198.44 - /index.html - 0.77ms
+[HIT] 10.115.198.44 - /css/style.css - 54.78ms
+[HIT] 10.115.198.44 - /assets/iflab.png - 1.01ms
+[HIT] 10.115.198.44 - /assets/network.png - 3.99ms
+[HIT] 10.115.198.44 - /assets/iflab.png - 0.30ms
