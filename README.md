@@ -64,7 +64,7 @@ Setiap komponen akan menghasilkan file rekam jejaknya masing-masing secara otoma
 - `log_proxy.txt`
 - `log_client.txt`
 
-## 👥 Tim Pengembang
+## Tim Pengembang
 
 **Kelompok 3 - IF-48-06**
 
